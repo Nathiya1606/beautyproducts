@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fffafa;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: white;
+    box-shadow: 0 2px 10px #ddd;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #e76f91;
+    font-size: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e76f91;
+}
+
+.search input {
+    padding: 10px;
+    border: 1px solid #e7a1b4;
+    border-radius: 20px;
+}
+
+.search button {
+    padding: 10px 15px;
+    background: #e76f91;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #ffe8ef;
+    margin: 30px 5%;
+    padding: 40px;
+    border-radius: 20px;
+    gap: 25px;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h4 {
+    color: #e76f91;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #3c2630;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 40%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e76f91;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* HEADINGS */
+.heading {
+    text-align: center;
+    margin: 40px 0 25px;
+    font-size: 30px;
+    color: #4b2634;
+}
+
+/* CATEGORIES */
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 5%;
+    flex-wrap: wrap;
+}
+
+.category {
+    background: #fce4ec;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.category img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.category h3 {
+    margin: 12px;
+}
+
+.category a {
+    color: #d64f79;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px 5%;
+}
+
+.product {
+    background: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ead9df;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product h3 {
+    margin: 12px 0;
+}
+
+.product p {
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.product h4 {
+    color: #e76f91;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.product button {
+    background: #e76f91;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* PARTNERS */
+.about {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+}
+
+.partners {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+    color: #d77b97;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-around;
+    background: #35252c;
+    color: white;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+footer h3 {
+    color: #ffb6c9;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 10px 0;
+    color: #ddd;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 450px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
